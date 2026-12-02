@@ -11,8 +11,9 @@
 <body>
   <div class="frame">
     <header class="top">
-      <a class="brand" href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>{{ site.title | escape }}</a>
+      <a class="brand" href="{{ '/blog/' | relative_url }}" {% if page.url == '/blog/' %}aria-current="page"{% endif %}>{{ site.title | escape }}</a>
       <nav aria-label="博客栏目">
+        <a href="{{ '/' | relative_url }}">设计作品</a>
         {% for section in site.data.blog_sections %}
           {% assign path = '/journal/' | append: section.key | append: '/' %}
           <a href="{{ path | relative_url }}" {% if page.url == path %}aria-current="page"{% endif %}>{{ section.name | escape }}</a>

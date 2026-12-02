@@ -1,18 +1,137 @@
----
-layout: blog
----
-<section class="hero" aria-labelledby="blog-title">
-  <div><h1 id="blog-title">{{ site.title | escape }}</h1><p class="intro">写生活里的小事、工程采购里的经验，也记录最近学明白的东西。</p></div>
-  <div class="motif" aria-hidden="true"><span></span></div>
-</section>
-<nav class="section-links" aria-label="按主题浏览">
-  {% for section in site.data.blog_sections %}
-    {% assign path = '/journal/' | append: section.key | append: '/' %}
-    <a id="{{ section.key }}" href="{{ path | relative_url }}"><strong>{{ section.name | escape }}</strong><span>{{ section.description | escape }}</span></a>
-  {% endfor %}
-</nav>
-<section class="entry-list" aria-labelledby="recent">
-  <h2 id="recent">最近更新</h2>
-  {% include blog-entries.html entries=site.posts limit=5 %}
-</section>
-<p class="archive"><a href="{{ '/journal/' | relative_url }}">查看全部文章</a></p>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="三点的个人设计作品集，收录品牌视觉、海报、书籍排版与内容封面。">
+  <meta name="theme-color" content="#fbfaf7">
+  <title>三点设计作品集</title>
+  <link rel="icon" href="img/favicon.ico">
+  <link rel="stylesheet" href="portfolio/style.css">
+  <script defer src="portfolio/gallery.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="site-header wrap">
+    <a href="./" class="wordmark" aria-current="page"><span class="mark" aria-hidden="true"></span>三点<span class="wordmark-divider"></span><span class="wordmark-caption">SANDIAN</span></a>
+    <nav aria-label="主导航">
+      <a href="#work">作品</a>
+      <a href="#about">关于</a>
+      <a href="blog/">博客</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="page-title">
+      <div>
+        <p class="hero-label" lang="en">DESIGN PORTFOLIO</p>
+        <h1 id="page-title">三点的<br>设计作品集<span class="title-period" aria-hidden="true">.</span></h1>
+        <p class="intro">品牌标志、海报和书籍排版。这里收录我做过的设计，以及它们在不同载体上的样子。</p>
+        <a class="button" href="#work">浏览作品</a>
+      </div>
+      <figure class="feature">
+        <a href="portfolio/images/blue-ocean.webp" class="feature-image" data-project="blue-ocean" aria-label="查看蓝海教育品牌视觉">
+          <img src="portfolio/images/blue-ocean.webp" alt="蓝海教育标志应用在奶白色工作服、深蓝书包和文具上" width="1440" height="1080" fetchpriority="high">
+        </a>
+        <figcaption><span>蓝海教育</span><span>品牌视觉 · 物料应用</span></figcaption>
+      </figure>
+    </section>
+
+    <section id="work" class="work wrap" aria-labelledby="work-title">
+      <div class="section-head">
+        <h2 id="work-title">设计作品</h2>
+        <div class="filters" role="group" aria-label="筛选作品" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" data-filter="brand" aria-pressed="false">品牌视觉</button>
+          <button type="button" data-filter="poster" aria-pressed="false">海报</button>
+          <button type="button" data-filter="editorial" aria-pressed="false">排版</button>
+          <button type="button" data-filter="cover" aria-pressed="false">内容封面</button>
+        </div>
+      </div>
+      <p class="sr-only" role="status" id="filter-status"></p>
+      <div class="work-grid">
+        <article class="card" data-category="brand">
+          <a href="portfolio/images/blue-ocean.webp" data-project="blue-ocean">
+            <div class="card-image logo-image">
+              <img src="portfolio/images/blue-ocean-logo.webp" alt="蓝色鲸鱼和圆点组成的蓝海教育标志" width="1440" height="960" loading="lazy">
+            </div>
+            <div class="card-caption"><h3>蓝海教育</h3><p>品牌视觉</p></div>
+          </a>
+          <template id="blue-ocean">
+            <p>蓝色鲸鱼代表蓝海教育，圆点代表小朋友。标志表达了「带小朋友拥抱世界」的愿景，并应用到工作服、书包和文具的展示方案中。</p>
+            <figure><img src="portfolio/images/blue-ocean-logo.webp" alt="蓝海教育鲸鱼标志" width="1440" height="960"><figcaption>鲸鱼与圆点组成的标志</figcaption></figure>
+            <figure><img src="portfolio/images/blue-ocean.webp" alt="刺绣工作服、书包、笔记本、笔袋和水瓶的物料效果图" width="1440" height="1080" loading="lazy"><figcaption>K12 工作服与学生物料效果图</figcaption></figure>
+          </template>
+        </article>
+        <article class="card" data-category="poster">
+          <a href="portfolio/images/fei-mu.webp" data-project="fei-mu">
+            <div class="card-image film-image">
+              <img src="portfolio/images/fei-mu.webp" alt="黑白剧照与竖排标题组成的费穆电影专题展览海报" width="1055" height="1491" loading="lazy">
+            </div>
+            <div class="card-caption"><h3>费穆电影的「空气」</h3><p>展览海报</p></div>
+          </a>
+          <template id="fei-mu">
+            <p>以费穆的电影「空气说」为主题，用黑白剧照、竖排标题和分栏文字组织内容，让读者从图像进入作品，再读电影观念和创作背景。</p>
+            <figure><img src="portfolio/images/fei-mu.webp" alt="费穆电影空气说展览海报全版" width="1055" height="1491"></figure>
+          </template>
+        </article>
+        <article class="card" data-category="editorial">
+          <a href="portfolio/images/pause-cover.webp" data-project="pause">
+            <div class="card-image book-image">
+              <img src="portfolio/images/pause-cover.webp" alt="《三周息止之书》的淡绿色书名与小兔插画封面" width="918" height="1300" loading="lazy">
+            </div>
+            <div class="card-caption"><h3>三周息止之书</h3><p>书籍排版</p></div>
+          </a>
+          <template id="pause">
+            <p>一本 35 页的练习手册。封面使用兔子插画和柔和配色，内页用统一的标题区和书写空间安排每日练习。</p>
+            <figure><img src="portfolio/images/pause-cover.webp" alt="三周息止之书封面" width="918" height="1300"><figcaption>封面</figcaption></figure>
+            <figure><img src="portfolio/images/pause-interior.webp" alt="当日息止日记练习页面" width="848" height="1200" loading="lazy"><figcaption>每日练习页</figcaption></figure>
+          </template>
+        </article>
+        <article class="card" data-category="editorial">
+          <a href="portfolio/images/jinling.webp" data-project="jinling">
+            <div class="card-image trip-image">
+              <img src="portfolio/images/jinling.webp" alt="深绿色策马金陵五天行程卡，行程与风景图片交错排列" width="1000" height="1500" loading="lazy">
+            </div>
+            <div class="card-caption"><h3>策马金陵</h3><p>行程排版</p></div>
+          </a>
+          <template id="jinling">
+            <p>将五天行程合在一张竖版长图里。日期提供清晰的定位，景点图片和时间安排并置，方便按天查阅。</p>
+            <figure><img src="portfolio/images/jinling.webp" alt="策马金陵五天行程安排全版" width="1000" height="1500"></figure>
+          </template>
+        </article>
+        <article class="card" data-category="cover">
+          <a href="portfolio/images/after-work.webp" data-project="after-work">
+            <div class="card-image social-image">
+              <img src="portfolio/images/after-work.webp" alt="下班后的两小时封面，亮黄色标题和夜间书桌场景" width="1440" height="1080" loading="lazy">
+            </div>
+            <div class="card-caption"><h3>下班后的两小时</h3><p>内容封面</p></div>
+          </a>
+          <template id="after-work">
+            <p>横版内容封面。用高对比的大字突出「下班后的 2 小时」，再用夜晚书桌的光线和人物交代生活场景。</p>
+            <figure><img src="portfolio/images/after-work.webp" alt="下班后的两小时横版封面" width="1440" height="1080"></figure>
+          </template>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about wrap" aria-labelledby="about-title">
+      <div><h2 id="about-title">关于三点</h2><p>我做品牌视觉、海报和排版，也在博客里写下生活、采购工作和学习中的经验。</p></div>
+      <a class="text-link" href="blog/">阅读我的博客</a>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>三点 · 设计作品集</span>
+    <a href="https://github.com/sandiansky">GitHub</a>
+  </footer>
+
+  <dialog id="project-dialog" aria-labelledby="project-title">
+    <div class="dialog-header">
+      <div><p id="project-category"></p><h2 id="project-title"></h2></div>
+      <form method="dialog"><button class="close" type="submit" aria-label="关闭作品详情" autofocus>×</button></form>
+    </div>
+    <div id="project-content" class="project-content"></div>
+  </dialog>
+</body>
+</html>

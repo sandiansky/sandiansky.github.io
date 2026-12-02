@@ -1,0 +1,18 @@
+---
+layout: blog
+---
+<section class="hero" aria-labelledby="blog-title">
+  <div><h1 id="blog-title">{{ site.title | escape }}</h1><p class="intro">写生活里的小事、工程采购里的经验，也记录最近学明白的东西。</p></div>
+  <div class="motif" aria-hidden="true"><span></span></div>
+</section>
+<nav class="section-links" aria-label="按主题浏览">
+  {% for section in site.data.blog_sections %}
+    {% assign path = '/journal/' | append: section.key | append: '/' %}
+    <a id="{{ section.key }}" href="{{ path | relative_url }}"><strong>{{ section.name | escape }}</strong><span>{{ section.description | escape }}</span></a>
+  {% endfor %}
+</nav>
+<section class="entry-list" aria-labelledby="recent">
+  <h2 id="recent">最近更新</h2>
+  {% include blog-entries.html entries=site.posts limit=5 %}
+</section>
+<p class="archive"><a href="{{ '/journal/' | relative_url }}">查看全部文章</a></p>
