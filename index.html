@@ -41,12 +41,25 @@
         <div class="filters" role="group" aria-label="筛选作品" hidden>
           <button type="button" data-filter="all" aria-pressed="true">全部</button>
           <button type="button" data-filter="brand" aria-pressed="false">品牌视觉</button>
+          <button type="button" data-filter="product" aria-pressed="false">产品设计</button>
           <button type="button" data-filter="poster" aria-pressed="false">海报</button>
           <button type="button" data-filter="editorial" aria-pressed="false">排版</button>
         </div>
       </div>
       <p class="sr-only" role="status" id="filter-status"></p>
       <div class="work-grid">
+        <article class="card" data-category="product">
+          <a href="portfolio/images/you-ren-mower.webp" data-project="you-ren-mower">
+            <div class="card-image mower-image">
+              <img src="portfolio/images/you-ren-mower.webp" alt="游刃骑乘式仿生割草机毕业设计展板" width="803" height="1201" loading="lazy">
+            </div>
+            <div class="card-caption"><h3>游刃｜骑乘式仿生割草机</h3><p>产品设计</p></div>
+          </a>
+          <template id="you-ren-mower">
+            <p>一款面向庭院与草坪养护场景的骑乘式仿生割草机概念。展板以整机渲染为主视觉，配合草图、三视图和局部特写，展示浮动割台、快拆集草模块与仪表交互。</p>
+            <figure class="long-poster"><img src="portfolio/images/you-ren-mower.webp" alt="游刃产品设计完整展板，包含渲染图、功能结构、产品细节和三视图" width="803" height="1201"></figure>
+          </template>
+        </article>
         <article class="card" data-category="brand">
           <a href="portfolio/images/blue-ocean.webp" data-project="blue-ocean">
             <div class="card-image logo-image">
