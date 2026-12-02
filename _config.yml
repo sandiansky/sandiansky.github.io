@@ -1,5 +1,5 @@
-title: 三点的博客
-description: 记录生活、工程采购和学习笔记。
+title: 三点设计作品集
+description: 三点的个人设计作品集，收录品牌视觉、海报与书籍排版。
 timezone: Asia/Shanghai
 permalink: /journal/:year-:month-:day-:title.html
 defaults:
@@ -8,7 +8,16 @@ defaults:
       type: posts
     values:
       layout: post
+      published: false
 exclude:
-  - journal/walking-note.html
-  - journal/before-requesting-quotes.html
-  - journal/profit-and-cash.html
+  - "2018"
+  - archives
+  - badminton-scoreboard
+  - blog
+  - css
+  - gallery
+  - img
+  - journal
+  - js
+  - tags
+  - portfolio/images/after-work.webp
