@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="三点的个人设计作品集，收录品牌视觉、海报、书籍排版与内容封面。">
+  <meta name="description" content="三点的个人设计作品集，收录品牌视觉、海报与书籍排版。">
   <meta name="theme-color" content="#fbfaf7">
   <title>三点设计作品集</title>
-  <link rel="icon" href="img/favicon.ico">
+  <link rel="icon" href="portfolio/favicon.ico">
   <link rel="stylesheet" href="portfolio/style.css">
   <script defer src="portfolio/gallery.js"></script>
 </head>
@@ -16,8 +16,6 @@
     <a href="./" class="wordmark" aria-current="page"><span class="mark" aria-hidden="true"></span>三点<span class="wordmark-divider"></span><span class="wordmark-caption">SANDIAN</span></a>
     <nav aria-label="主导航">
       <a href="#work">作品</a>
-      <a href="#about">关于</a>
-      <a href="blog/">博客</a>
     </nav>
   </header>
 
@@ -45,7 +43,6 @@
           <button type="button" data-filter="brand" aria-pressed="false">品牌视觉</button>
           <button type="button" data-filter="poster" aria-pressed="false">海报</button>
           <button type="button" data-filter="editorial" aria-pressed="false">排版</button>
-          <button type="button" data-filter="cover" aria-pressed="false">内容封面</button>
         </div>
       </div>
       <p class="sr-only" role="status" id="filter-status"></p>
@@ -100,30 +97,12 @@
             <figure><img src="portfolio/images/jinling.webp" alt="策马金陵五天行程安排全版" width="1000" height="1500"></figure>
           </template>
         </article>
-        <article class="card" data-category="cover">
-          <a href="portfolio/images/after-work.webp" data-project="after-work">
-            <div class="card-image social-image">
-              <img src="portfolio/images/after-work.webp" alt="下班后的两小时封面，亮黄色标题和夜间书桌场景" width="1440" height="1080" loading="lazy">
-            </div>
-            <div class="card-caption"><h3>下班后的两小时</h3><p>内容封面</p></div>
-          </a>
-          <template id="after-work">
-            <p>横版内容封面。用高对比的大字突出「下班后的 2 小时」，再用夜晚书桌的光线和人物交代生活场景。</p>
-            <figure><img src="portfolio/images/after-work.webp" alt="下班后的两小时横版封面" width="1440" height="1080"></figure>
-          </template>
-        </article>
       </div>
-    </section>
-
-    <section id="about" class="about wrap" aria-labelledby="about-title">
-      <div><h2 id="about-title">关于三点</h2><p>我做品牌视觉、海报和排版，也在博客里写下生活、采购工作和学习中的经验。</p></div>
-      <a class="text-link" href="blog/">阅读我的博客</a>
     </section>
   </main>
 
   <footer class="site-footer wrap">
     <span>三点 · 设计作品集</span>
-    <a href="https://github.com/sandiansky">GitHub</a>
   </footer>
 
   <dialog id="project-dialog" aria-labelledby="project-title">
