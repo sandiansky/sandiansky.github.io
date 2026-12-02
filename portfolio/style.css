@@ -73,9 +73,11 @@ h1 { font-weight: 850; line-height: 1.13; letter-spacing: -.055em; font-size: cl
 .logo-image { background: #f0f3f5; }
 .logo-image img { width: 82%; height: 80%; }
 .film-image { background: #e6dfd4; }
+.outdoor-image { background: #dce4ef; }
 .book-image { background: #e7ebdb; }
 .trip-image { background: #dce2d1; }
-:is(.film-image, .book-image, .trip-image) img { width: 88%; height: 89%; filter: drop-shadow(0 4px 11px #23231d35); }
+:is(.film-image, .outdoor-image, .book-image, .trip-image) img { width: 88%; height: 89%; filter: drop-shadow(0 4px 11px #23231d35); }
+.trip-image img { width: 100%; height: 100%; object-fit: cover; object-position: center top; filter: none; }
 .card-caption { display: flex; justify-content: space-between; align-items: baseline; gap: .45rem; flex-wrap: wrap; padding: .8rem 0; border-bottom: 1px solid var(--line); }
 .card-caption h3 { font-size: 1.0625rem; line-height: 1.35; }
 .card-caption p { color: var(--muted); font-size: .875rem; }
@@ -92,6 +94,7 @@ dialog::backdrop { background: rgb(22 18 15 / .72); }
 .project-content > p { line-height: 1.72; color: var(--muted); }
 .project-content figure { margin-top: 1.25rem; background: #eeebe5; padding: .75rem; border-radius: .4rem; }
 .project-content img { margin-inline: auto; max-height: 80vh; object-fit: contain; }
+.project-content .long-poster img { max-height: none; }
 .project-content figcaption { color: var(--muted); text-align: center; margin-top: .65rem; font-size: .875rem; }
 
 @media (max-width: 52rem) {
