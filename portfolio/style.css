@@ -73,10 +73,11 @@ h1 { font-weight: 850; line-height: 1.13; letter-spacing: -.055em; font-size: cl
 .logo-image { background: #f0f3f5; }
 .logo-image img { width: 82%; height: 80%; }
 .film-image { background: #e6dfd4; }
+.mower-image { background: #e5e7e2; }
 .outdoor-image { background: #dce4ef; }
 .book-image { background: #e7ebdb; }
 .trip-image { background: #dce2d1; }
-:is(.film-image, .outdoor-image, .book-image, .trip-image) img { width: 88%; height: 89%; filter: drop-shadow(0 4px 11px #23231d35); }
+:is(.film-image, .mower-image, .outdoor-image, .book-image, .trip-image) img { width: 88%; height: 89%; filter: drop-shadow(0 4px 11px #23231d35); }
 .trip-image img { width: 100%; height: 100%; object-fit: cover; object-position: center top; filter: none; }
 .card-caption { display: flex; justify-content: space-between; align-items: baseline; gap: .45rem; flex-wrap: wrap; padding: .8rem 0; border-bottom: 1px solid var(--line); }
 .card-caption h3 { font-size: 1.0625rem; line-height: 1.35; }
